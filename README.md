@@ -16,7 +16,7 @@ omics and enhancing functional interpretation in cancer, immunology, and precisi
 
 ![img.png](imgs/img.png)
 ## Data 
-**The training datasets for DGAT model, pre-trained model and Spatial Transcriptomics for predictions can be downloaded [here](https://drive.google.com/drive/folders/1M9gIOFjK4wBk7DEj9MrwAlV8OHEgS2BA?usp=sharing).**
+**The training datasets for DGAT model, pre-trained model and Spatial Transcriptomics for predictions can be downloaded [here](https://zenodo.org/records/23896227).**
 
 For prediction using pretrainde model, please download `DGAT_prediction_ST_data`, `DGAT_pretrained_models` to the same path as this Readme.
 
